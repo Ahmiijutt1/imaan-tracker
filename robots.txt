@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmiijutt1.github.io/imaan-tracker/sitemap.xml
