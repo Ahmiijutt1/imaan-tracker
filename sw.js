@@ -1,5 +1,5 @@
 /* Imaan service worker: offline shell. Cache-first; a new version waits until the user taps Update. */
-const VER="4.3.0",CACHE="imaan2-shell-"+VER,PREFIX="imaan2-";
+const VER="5.0.0",CACHE="imaan2-shell-"+VER,PREFIX="imaan2-";
 const CORE=["./","index.html","manifest.webmanifest"],OPTIONAL=["favicon.ico","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png","privacy.html"].concat(["fonts/nastaleeq.woff", "fonts/naskh.woff", "quran/text.json", "quran/index.json", "quran/tr/en.sahih.json", "quran/tr/ur.jalandhry.json"]);
 self.addEventListener("install",e=>e.waitUntil((async()=>{
   const c=await caches.open(CACHE);
