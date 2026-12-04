@@ -60,7 +60,7 @@
   {
    "name": "Quran",
    "short_name": "Quran",
-   "url": "./?tab=quran&sub=read",
+   "url": "./?tab=quran&sub=text",
    "icons": [
     {
      "src": "icons/icon-192.png",
