@@ -1,0 +1,88 @@
+{
+ "name": "Imaan",
+ "short_name": "Imaan",
+ "description": "A private place to keep your prayers, Quran, zikr and reflections.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#F8F6F0",
+ "theme_color": "#164F43",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "./",
+ "lang": "en",
+ "categories": [
+  "lifestyle",
+  "education"
+ ],
+ "shortcuts": [
+  {
+   "name": "Salah",
+   "short_name": "Salah",
+   "url": "./?tab=worship&sub=salah",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Zikr counter",
+   "short_name": "Zikr",
+   "url": "./?tab=worship&sub=zikr",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Quran",
+   "short_name": "Quran",
+   "url": "./?tab=quran&sub=text",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "icons/shot-wide.png",
+   "sizes": "1280x720",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Today at a glance"
+  },
+  {
+   "src": "icons/shot-narrow.png",
+   "sizes": "390x844",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Prayers, zikr and Quran"
+  }
+ ]
+}
