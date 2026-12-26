@@ -1,0 +1,6 @@
+Permission received from QuranWBW by email, 5 Dec 2026, 2:58 PM (to ahmad624246@gmail.com). Conditions:
+1. The app stays free (sadaqa-e-jaria) for all users: NO ads, Quran text never behind a paywall.
+2. Use the font ONLY WITH its compatible Quran text, WITHOUT modification. Text must appear exactly as on QUL / Quran.com / QuranWBW.com. Use QUL "indopak-nastaleeq" (NOT the deprecated "indopak"); Quran Foundation API field: text_indopak_nastaleeq.
+3. Font only for displaying Quran text or Quranic duas with reference to the exact ayah.
+4. Font must NOT be used for anything else (non-Quranic duas, notices, UI, etc.).
+5. Mention all credits listed in the README inside the ZIP at https://drive.google.com/drive/folders/18ijdS9QkhXah9nQKOyDJJFiZRdlLrahA , including that prior permission was obtained to use the original, unmodified Quran text and font, with permission restricted to displaying the Quran text only.

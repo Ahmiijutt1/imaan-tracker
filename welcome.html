@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imaan · A private place for your prayers, Quran and zikr</title>
+<meta name="description" content="Imaan is a free, private web app to track prayers, read the Quran, count zikr, and reflect. It works offline and keeps your records on your device.">
+<link rel="canonical" href="https://imaantracker.netlify.app/welcome.html"><link rel="icon" href="favicon.ico">
+<meta property="og:type" content="website"><meta property="og:title" content="Imaan: a private place for your prayers, Quran and zikr"><meta property="og:description" content="Free, offline, and your records stay on your device."><meta property="og:url" content="https://imaantracker.netlify.app/welcome.html"><meta property="og:image" content="https://imaantracker.netlify.app/icons/icon-512.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; font-src 'self'">
+<style>
+@font-face{font-family:"Imaan Serif";src:url(fonts/serif.woff) format("woff");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Imaan Sans";src:url(fonts/dmsans.woff) format("woff");font-weight:100 1000;font-display:swap}
+:root{--ink:#0A3329;--night:#0F4D3F;--saf:#E7C876;--mint:#0F6B4F;--sky:#CFE0D2;--peach:#F1E2B8;--cream:#F6F0E3;--bg:#F6F0E3;--card:#fff;--mut:#4F6157;--line:#E3D9C2}
+@media(prefers-color-scheme:dark){:root{--bg:#0B1F19;--card:#16342A;--ink:#F3EEDF;--mut:#B7C9BE;--line:#24473A}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Imaan Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Imaan Serif",Georgia,serif;font-weight:700;line-height:1.15;margin:0}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(180deg,#0A3329 0%,#0F4D3F 65%,#1E4337 100%);color:#fff;text-align:center;padding:38px 0 64px;border-radius:0 0 40px 40px}
+.hero img.ic{width:84px;height:84px;border-radius:22px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.hero h1{font-size:clamp(2.4rem,7vw,4rem);margin:18px 0 10px}
+.hero p.lead{font-size:1.15rem;max-width:34em;margin:0 auto;opacity:.92}
+.pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.pills span{background:rgba(255,255,255,.16);padding:9px 16px;border-radius:99px;font-weight:650;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:99px;font-weight:700;text-decoration:none;font-size:1.05rem}
+.btn.hl{background:var(--saf);color:var(--ink)}
+.btn.ghost{background:rgba(255,255,255,.14);color:#fff}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+section{padding:54px 0 4px}
+section h2{font-size:clamp(1.7rem,4.5vw,2.3rem);text-align:center;margin-bottom:8px}
+section p.sub{text-align:center;color:var(--mut);max-width:36em;margin:0 auto 26px}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 20px;margin:0 -20px;-webkit-overflow-scrolling:touch}
+.shots figure{margin:0;flex:none;width:min(66vw,270px);scroll-snap-align:center}
+.shots img{width:100%;height:auto;aspect-ratio:780/1688;border-radius:30px;box-shadow:0 10px 34px rgba(31,27,61,.22);display:block;background:var(--card)}
+.shots figcaption{text-align:center;margin-top:12px}
+.shots figcaption b{display:block;font-family:"Imaan Serif",Georgia,serif;font-size:1.15rem}
+.shots figcaption span{color:var(--mut);font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;counter-reset:s}
+.steps div{background:var(--card);border-radius:24px;padding:22px;box-shadow:0 6px 24px rgba(31,27,61,.08);counter-increment:s}
+.steps div::before{content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--saf);color:var(--ink);font-family:"Imaan Serif",Georgia,serif;font-weight:800;font-size:1.3rem;margin-bottom:12px}
+.steps b{display:block;font-size:1.1rem;margin-bottom:4px}
+.steps span,.why span{color:var(--mut)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.why div{background:var(--card);border-radius:22px;padding:18px 20px}
+.why b{display:block;margin-bottom:3px}
+.install{background:var(--card);border-radius:24px;padding:22px 24px;max-width:640px;margin:0 auto}
+.install ol{margin:8px 0 0;padding-inline-start:1.2em}.install li{margin:.4em 0}
+.note{max-width:640px;margin:26px auto 0;color:var(--mut);font-size:.95rem;text-align:center}
+footer{text-align:center;padding:34px 20px 50px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:900px){.shots{justify-content:center;flex-wrap:wrap;overflow:visible}}
+</style></head><body>
+<header class="hero"><div class="wrap"><img class="ic" src="icons/icon-192.png" alt="Imaan app icon" width="84" height="84">
+<h1>Pray. Read. Remember.</h1>
+<p class="lead">Imaan keeps your prayers, Quran and zikr in one calm place. It is free, private and works without internet.</p>
+<div class="pills"><span>Free</span><span>No account</span><span>No ads</span><span>Works offline</span><span>English and Urdu</span></div>
+<div class="ctas"><a class="btn hl" href="./">Open Imaan</a><a class="btn ghost" href="./?tour=1">Take the one-minute tour</a></div></div></header>
+<main class="wrap">
+<section><h2>See how it looks</h2><p class="sub">Real screens from the app. Swipe to see more.</p>
+<div class="shots">
+<figure><img src="welcome/home.jpg" width="780" height="1688" loading="lazy" alt="The Home screen with a sky, the countdown to the next prayer and a button to log the current prayer"><figcaption><b>Home</b><span>The time left for this prayer, and one big button to log it.</span></figcaption></figure>
+<figure><img src="welcome/pray.jpg" width="780" height="1688" loading="lazy" alt="The Pray screen with six large buttons"><figcaption><b>Pray</b><span>Prayers, adhkar, zikr, duas, fasting and Qibla in one place.</span></figcaption></figure>
+<figure><img src="welcome/zikr.jpg" width="780" height="1688" loading="lazy" alt="The zikr counter with a large tap circle"><figcaption><b>Zikr</b><span>Tap anywhere to count. Undo any mistake.</span></figcaption></figure>
+<figure><img src="welcome/quran.jpg" width="780" height="1688" loading="lazy" alt="The Quran screen with a list of surahs"><figcaption><b>Quran</b><span>Pick a surah, read, and keep your place.</span></figcaption></figure>
+<figure><img src="welcome/qibla.jpg" width="780" height="1688" loading="lazy" alt="The Qibla screen with a map and a compass"><figcaption><b>Qibla</b><span>A simple map and a compass. Works offline.</span></figcaption></figure>
+<figure><img src="welcome/journey.jpg" width="780" height="1688" loading="lazy" alt="The Journey screen with a weekly summary"><figcaption><b>Journey</b><span>Your week at a glance. Nothing here judges you.</span></figcaption></figure>
+<figure><img src="welcome/me.jpg" width="780" height="1688" loading="lazy" alt="The Me screen with settings and backup"><figcaption><b>Me</b><span>Language, reminders, privacy, backup and new phone.</span></figcaption></figure>
+</div></section>
+<section><h2>Start in three steps</h2><p class="sub">The first-time setup takes about a minute, and every step can be skipped.</p>
+<div class="steps"><div><b>Choose your city</b><span>Prayer times and the Qibla direction are worked out on your phone.</span></div><div><b>Tap when you pray</b><span>One tap on Home logs the current prayer. Tap a circle later to change it.</span></div><div><b>Back up now and then</b><span>There is no account, so save a backup file about once a week from Me.</span></div></div></section>
+<section><h2>Made to be calm and private</h2><p class="sub">No ads, no tracking and no sign-up.</p>
+<div class="why"><div><b>Stays on your phone</b><span>Your records are saved in your own browser. Nothing is sent to us.</span></div><div><b>Works offline</b><span>Open it once with internet and it keeps working without.</span></div><div><b>Big and clear</b><span>Large buttons and text you can enlarge. Full right-to-left Urdu.</span></div><div><b>Gentle reminders</b><span>Optional, and only the ones you turn on.</span></div></div></section>
+<section><h2>Put it on your phone</h2><p class="sub">It installs like an app, with no app store.</p>
+<div class="install"><ol><li><b>iPhone:</b> open this page in Safari, tap Share, then "Add to Home Screen".</li><li><b>Android:</b> open it in Chrome, open the menu, then "Install app" or "Add to Home screen".</li><li>Open it once with internet so it can save itself for offline use.</li></ol></div>
+<p class="note">On iPhone, Safari can clear a website's data after about a week of not using it. Adding Imaan to the Home Screen avoids that, and a backup file protects your records either way.</p></section>
+<section><h2>Good to know</h2>
+<p class="note" style="margin-top:8px">Imaan is a personal tool, not a source of religious rulings. Prayer times are calculated on your phone, so please check them against your local mosque. The Arabic text, adhkar and duas are still waiting for a scholar's review. If you find a mistake, tell us from the About page inside the app.</p></section>
+</main>
+<footer><a href="./">Open the app</a> · <a href="privacy.html">Privacy policy</a></footer>
+</body></html>
