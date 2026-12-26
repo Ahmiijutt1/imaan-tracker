@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg" width="100%" alt="Imaan: prayers, Quran, zikr and reflection">
+<img src="favicon.ico" width="fit" alt="Imaan: prayers, Quran, zikr and reflection">
 
 ### A quiet, private companion for your daily worship
 
